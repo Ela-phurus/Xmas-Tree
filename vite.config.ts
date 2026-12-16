@@ -6,6 +6,9 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
+    // Use relative URLs so the production build also works under
+    // https://<username>.github.io/<repository>/.
+    base: './',
     plugins: [
       react(),
       tailwindcss(),
